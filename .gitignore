@@ -32,6 +32,9 @@ yarn-error.log*
 
 # env files (can opt-in for committing if needed)
 .env*
+AGENTS.md
+Syntax_Terror_PRD_Antigravity.md
+CLAUDE.md
 
 # vercel
 .vercel
